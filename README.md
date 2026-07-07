@@ -1,12 +1,10 @@
 # WiFi CSI and Drone Navigation: 
 
-This repo has my attempt at the CSI localization exercise. I had about 9 days but was working full-time at Blinq alongside it, so the pipeline is deliberately minimal. The goal was to get something real running end-to-end on the Widar 3.0 dataset and then think honestly about why the setup would fall apart on a drone.
+This repo has my attempt at the CSI localization exercise. The pipeline is deliberately minimal. The goal was to get something real running end-to-end on the Widar 3.0 dataset and then think about why the setup would fall apart on a drone.
 
 ## Repo layout
-/code/classify.py    # the whole pipeline in one file
+/code/classify.py    # the whole pipeline in one file; 
 README.md            # this file
-
-That's it. No frameworks, no notebooks, no fluff.
 
 
 ## Part 1 — What I read and what I think
