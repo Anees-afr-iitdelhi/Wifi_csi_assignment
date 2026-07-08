@@ -41,7 +41,7 @@ Going into this assignment I honestly didn't know what CSI meant beyond "some Wi
      Split: 80/20 stratified train/test.
 
   ## What the code actually does
-  The widar_loader.py opens a .dat file and pulls out the CSI array using csiread; features.py takes that array and reduces it to 30 numbers, the mean amplitude on each subcarrier; classify.py is where everything comes together, it walks through every receiver-1 file, stacks the feature vectors into a matrix, reads the labels off the filenames, does the 80/20 split, fits the Random Forest, and prints accuracy and a confusion matrix.
+  Everything lives in one file, classify.py. It walks through every receiver-1 file, opens each .dat with csiread, and pulls out the scaled CSI array. For each file it takes the mean amplitude across all packets on antenna 0, which reduces each recording to 30 numbers, one per subcarrier. That becomes the feature vector. It reads the position label off the filename, stacks everything into a matrix, does the 80/20 stratified split, fits the Random Forest, and prints the accuracy and confusion matrix.
 
   ## Output and conclusions:
      Files parsed: 750
